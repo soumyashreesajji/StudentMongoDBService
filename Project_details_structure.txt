@@ -1,0 +1,41 @@
+student_service/
+
+├── app/
+│
+│   ├── models/
+│   │     ├── __init__.py
+│   │     ├── base.py
+│   │     ├── student.py
+│   │     ├── enrollment.py
+│   │     ├── attendance.py
+│   │     ├── academic_record.py
+│   │     ├── student_hold.py
+│   │     ├── advisor.py
+│   │     ├── document.py
+│   │     └── notification.py
+│
+│   ├── services/
+│   │     ├── student_service.py
+│   │     ├── enrollment_service.py
+│   │     └── attendance_service.py
+│
+│   ├── routes/
+│   │     ├── student_routes.py
+│   │     ├── enrollment_routes.py
+│   │     └── attendance_routes.py
+│
+│   ├── schemas/
+│   │     └── student_schema.py
+│
+│   ├── middleware/
+│   │     └── auth.py
+│
+│   ├── config.py
+│   └── __init__.py
+│
+├── tests/
+├── logs/
+├── requirements.txt
+├── .env
+├── run.py
+└── README.md
